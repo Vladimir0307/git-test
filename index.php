@@ -1,8 +1,8 @@
 <?php
 
-function f1(int $param = 11) {
+function f1(int $param = 11, int $newparam = 22) {
 	
-	$param *= 2;
+	$param = $param * $newparam;
 	
 	return $param;
 }
